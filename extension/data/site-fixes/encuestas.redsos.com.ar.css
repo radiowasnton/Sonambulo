@@ -1,0 +1,16 @@
+/* Status dots: the converted text colors turn red, green, orange and yellow into similar pastels. */
+td .fa-circle.colorRed {
+    color: #ff4d4d;
+}
+td .fa-circle.colorGreen {
+    color: #34d661;
+}
+td .fa-circle.colorOrange {
+    color: #ff7a1a;
+}
+td .fa-circle.colorYellow {
+    color: #ffe600;
+}
+td .fa-circle.colorYellow:before {
+    content: "\f10c"; /* a ring instead of a disc: the first attempt differs in shape, not only in color */
+}
